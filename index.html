@@ -930,7 +930,13 @@ const risultati=[
   [10,'Genea Lanzara','Romagna',24,34],
   [10,'Prime Service Sannio','Lions Teramo',18,33],
   [10,'TeamNetwork Albatro Nexgen','Proger Pall. Chieti 1975',30,45],
-  [10,'Innotech Serra Fasano','Puntoshop24 Putignano',29,24]
+  [10,'Innotech Serra Fasano','Puntoshop24 Putignano',29,24],
+  [11,'Aretusa','Prime Service Sannio',33,22],
+  [11,'Puntoshop24 Putignano','CUS Palermo',29,21],
+  [11,'Proger Pall. Chieti 1975','Innotech Serra Fasano',38,26],
+  [11,'Camerano','Genea Lanzara',41,37],
+  [11,'Romagna','Monteprandone',28,29],
+  [11,'Lions Teramo','TeamNetwork Albatro Nexgen',31,20]
 ];
 const NOI='Innotech Serra Fasano';
 const partite=[ // Serie A Silver maschile, girone B – calendario FIGH. Per il link al video della partita aggiungi tv:'https://www.youtube.com/watch?v=...'. Per un risultato scrivi ris:'28-25' (prima i gol di casa)
@@ -1044,7 +1050,7 @@ const giovanili={
   [2,'2026-11-22T11:30','Pallamano Altamura','Pallamano Conversano A',42,43],
   [2,'2026-11-22T17:00','Pallamano Conversano Norba','Pallamano Noci',42,16],
   [2,'2026-11-23T18:45','Pallamano Putignano','Innotech Serra Fasano',53,18],
-  [2,'2026-12-06T11:00','Handball New Team Fasano','Fidelis Andria',null,null],
+  [2,'2026-12-06T11:00','Handball New Team Fasano','Fidelis Andria',12,31],
   [3,'2026-12-27T11:00','Pallamano Noci','Pallamano Altamura',null,null],
   [3,'2026-12-13T11:00','Innotech Serra Fasano','Pallamano Conversano A',null,null],
   [3,'2026-12-13T16:30','Fidelis Andria','Pallamano Conversano Norba',null,null],
@@ -1100,10 +1106,10 @@ const giovanili={
   [1,'2026-11-18T18:30','Handball New Team Fasano','Pallamano Conversano',11,57],
   [2,'2026-11-23T19:30','Pallamano Noci','Handball New Team Fasano',12,29],
   [2,'2026-12-02T18:30','Fidelis Andria','Pallamano Putignano',19,45],
-  [2,'2026-12-06T16:45','Pallamano Conversano','Innotech Serra Fasano',null,null],
+  [2,'2026-12-06T16:45','Pallamano Conversano','Innotech Serra Fasano',44,14],
   [3,'2026-11-26T18:30','Pallamano Putignano','Pallamano Conversano',33,30],
-  [3,'2026-12-07T18:00','Fidelis Andria','Pallamano Noci',null,null],
-  [3,'2026-12-07T18:30','Handball New Team Fasano','Innotech Serra Fasano',null,null],
+  [3,'2026-12-07T17:00','Fidelis Andria','Pallamano Noci',28,26],
+  [3,'2026-12-07T18:30','Handball New Team Fasano','Innotech Serra Fasano',17,30],
   [4,'2026-12-13T18:00','Pallamano Conversano','Pallamano Noci',null,null],
   [4,'2026-12-15T19:30','Innotech Serra Fasano','Pallamano Putignano',null,null],
   [4,'2027-01-03T11:00','Handball New Team Fasano','Fidelis Andria',null,null],
@@ -1163,6 +1169,10 @@ const giovanili={
 
 // RASSEGNA STAMPA – stagione 2026/27. Per aggiungere un articolo copia una riga e cambia data (anno-mese-giorno), testata, titolo e link.
 const articoli=[
+  {data:'2026-12-09',testata:'FasanoLive',titolo:'Innotech Serra Fasano sconfitta da una Proger Chieti in grande forma',link:'https://fasanolive.com/innotech-serra-fasano-sconfitta-da-una-proger-chieti-in-grande-forma/'},
+  {data:'2026-12-08',testata:'HandballTime',titolo:'Innotech Serra Fasano sconfitta da una Proger Chieti in grande forma',link:'https://www.handballtime.it/serra-fasano-proger-chieti-sconfitta-reazione-trapani/'},
+  {data:'2026-12-08',testata:'Antenna Sud',titolo:'Pallamano A/M Silver, Serra Fasano si ferma a Chieti: pesante ko',link:'https://www.antennasud.com/pallamano-a-m-silver-serra-fasano-si-ferma-a-chieti-pesante-ko/'},
+  {data:'2026-12-06',testata:'HandballTime',titolo:'Proger Chieti, un’altra prova di forza: Serra Fasano superato 38-26',link:'https://www.handballtime.it/proger-chieti-serra-fasano-38-26-vilaro-show/'},
   {data:'2026-12-04',testata:'HandballTime',titolo:'Innotech Serra Fasano a Chieti per chiudere l’andata',link:'https://www.handballtime.it/innotech-serra-fasano-chieti-quinta-vittoria-serie-a-silver/'},
   {data:'2026-12-04',testata:'FasanoLive',titolo:'Innotech Serra Fasano a Chieti per chiudere l’andata',link:'https://fasanolive.com/innotech-serra-fasano-a-chieti-per-chiudere-landata/'},
   {data:'2026-12-04',testata:'Antenna Sud',titolo:'Pallamano A/M Silver, Fasano a Chieti per il quinto successo consecutivo',link:'https://www.antennasud.com/pallamano-a-m-silver-fasano-a-chieti-per-il-quinto-successo-consecutivo/'},
