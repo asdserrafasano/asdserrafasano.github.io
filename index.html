@@ -936,7 +936,13 @@ const risultati=[
   [11,'Proger Pall. Chieti 1975','Innotech Serra Fasano',38,26],
   [11,'Camerano','Genea Lanzara',41,37],
   [11,'Romagna','Monteprandone',28,29],
-  [11,'Lions Teramo','TeamNetwork Albatro Nexgen',31,20]
+  [11,'Lions Teramo','TeamNetwork Albatro Nexgen',30,21],
+  [12,'Aretusa','TeamNetwork Albatro Nexgen',30,17],
+  [12,'CUS Palermo','Genea Lanzara',24,21],
+  [12,'Camerano','Monteprandone',31,31],
+  [12,'Puntoshop24 Putignano','Proger Pall. Chieti 1975',39,37],
+  [12,'Romagna','Prime Service Sannio',44,21],
+  [12,'Lions Teramo','Innotech Serra Fasano',32,24]
 ];
 const NOI='Innotech Serra Fasano';
 const partite=[ // Serie A Silver maschile, girone B – calendario FIGH. Per il link al video della partita aggiungi tv:'https://www.youtube.com/watch?v=...'. Per un risultato scrivi ris:'28-25' (prima i gol di casa)
@@ -1052,12 +1058,12 @@ const giovanili={
   [2,'2026-11-23T18:45','Pallamano Putignano','Innotech Serra Fasano',53,18],
   [2,'2026-12-06T11:00','Handball New Team Fasano','Fidelis Andria',12,31],
   [3,'2026-12-27T11:00','Pallamano Noci','Pallamano Altamura',null,null],
-  [3,'2026-12-13T11:00','Innotech Serra Fasano','Pallamano Conversano A',null,null],
-  [3,'2026-12-13T16:30','Fidelis Andria','Pallamano Conversano Norba',null,null],
-  [3,'2026-12-13T18:00','Pallamano Putignano','Handball New Team Fasano',null,null],
+  [3,'2026-12-13T11:00','Innotech Serra Fasano','Pallamano Conversano A',28,45],
+  [3,'2026-12-13T16:30','Fidelis Andria','Pallamano Conversano Norba',39,20],
+  [3,'2026-12-13T18:00','Pallamano Putignano','Handball New Team Fasano',56,13],
   [4,'2026-12-20T12:00','Pallamano Altamura','Fidelis Andria',null,null],
   [4,'2026-12-21T17:00','Pallamano Conversano A','Pallamano Noci',null,null],
-  [4,'2026-12-22T16:30','Handball New Team Fasano','Innotech Serra Fasano',null,null],
+  [4,'2026-12-21T19:15','Handball New Team Fasano','Innotech Serra Fasano',null,null],
   [4,'2026-12-23T17:30','Pallamano Conversano Norba','Pallamano Putignano',null,null],
   [5,'2027-01-04T18:30','Pallamano Putignano','Pallamano Altamura',null,null],
   [5,'2027-01-10T11:00','Fidelis Andria','Pallamano Conversano A',null,null],
@@ -1110,8 +1116,8 @@ const giovanili={
   [3,'2026-11-26T18:30','Pallamano Putignano','Pallamano Conversano',33,30],
   [3,'2026-12-07T17:00','Fidelis Andria','Pallamano Noci',28,26],
   [3,'2026-12-07T18:30','Handball New Team Fasano','Innotech Serra Fasano',17,30],
-  [4,'2026-12-13T18:00','Pallamano Conversano','Pallamano Noci',null,null],
-  [4,'2026-12-15T19:30','Innotech Serra Fasano','Pallamano Putignano',null,null],
+  [4,'2026-12-13T18:00','Pallamano Conversano','Pallamano Noci',51,25],
+  [4,'2026-12-15T19:30','Innotech Serra Fasano','Pallamano Putignano',19,43],
   [4,'2027-01-03T11:00','Handball New Team Fasano','Fidelis Andria',null,null],
   [5,'2027-01-11T18:00','Fidelis Andria','Pallamano Conversano',null,null],
   [5,'2027-01-11T19:00','Pallamano Noci','Innotech Serra Fasano',null,null],
@@ -1169,6 +1175,11 @@ const giovanili={
 
 // RASSEGNA STAMPA – stagione 2026/27. Per aggiungere un articolo copia una riga e cambia data (anno-mese-giorno), testata, titolo e link.
 const articoli=[
+  {data:'2026-12-12',testata:'emmelle.it',titolo:'Pallamano, sabato a due facce: dominio Lions, stop per la Sirio Toyota',link:'https://www.emmelle.it/2026/12/12/pallamano-sabato-a-due-facce-dominio-lions-stop-per-la-sirio-toyota/'},
+  {data:'2026-12-11',testata:'HandballTime',titolo:'Lions Teramo, Izzi guarda al girone di ritorno: «Sarà molto più complicato»',link:'https://www.handballtime.it/lions-teramo-izzi-guarda-al-girone-di-ritorno-sara-molto-piu-complicato/'},
+  {data:'2026-12-10',testata:'Tuttosport24ore',titolo:'Lions Teramo, contro Serra Fasano comincia il ritorno: Izzi punta sui punti in casa',link:'https://www.tuttosport24ore.it/news/Lions-Teramo-contro-Serra-Fasano-comincia-il-ritorno-Izzi-punta-sui-punti-in-casa/216209.htm'},
+  {data:'2026-12-09',testata:'Go Fasano',titolo:'Serie A Silver, si spezza la striscia positiva dell’Innotech Fasano',link:'https://gofasano.com/secondarie/serie-a-silver-si-spezza-la-striscia-positiva-dellinnotech-fasano/'},
+  {data:'2026-12-09',testata:'Osservatorio Fasano',titolo:'Serie A Silver: stop per l’Innotech Serra Fasano, la Proger Chieti domina 38-26',link:'https://www.osservatoriooggi.it/sport/pallamano/serie-a-silver-stop-per-linnotech-serra-fasano-la-proger-chieti-domina-38-26/'},
   {data:'2026-12-09',testata:'FasanoLive',titolo:'Innotech Serra Fasano sconfitta da una Proger Chieti in grande forma',link:'https://fasanolive.com/innotech-serra-fasano-sconfitta-da-una-proger-chieti-in-grande-forma/'},
   {data:'2026-12-08',testata:'HandballTime',titolo:'Innotech Serra Fasano sconfitta da una Proger Chieti in grande forma',link:'https://www.handballtime.it/serra-fasano-proger-chieti-sconfitta-reazione-trapani/'},
   {data:'2026-12-08',testata:'Antenna Sud',titolo:'Pallamano A/M Silver, Serra Fasano si ferma a Chieti: pesante ko',link:'https://www.antennasud.com/pallamano-a-m-silver-serra-fasano-si-ferma-a-chieti-pesante-ko/'},
