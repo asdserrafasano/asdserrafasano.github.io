@@ -942,7 +942,13 @@ const risultati=[
   [12,'Camerano','Monteprandone',31,31],
   [12,'Puntoshop24 Putignano','Proger Pall. Chieti 1975',39,37],
   [12,'Romagna','Prime Service Sannio',44,21],
-  [12,'Lions Teramo','Innotech Serra Fasano',32,24]
+  [12,'Lions Teramo','Innotech Serra Fasano',32,24],
+  [13,'Proger Pall. Chieti 1975','Lions Teramo',36,39],
+  [13,'Prime Service Sannio','Camerano',26,31],
+  [13,'Monteprandone','CUS Palermo',36,34],
+  [13,'TeamNetwork Albatro Nexgen','Romagna',23,44],
+  [13,'Genea Lanzara','Puntoshop24 Putignano',26,29],
+  [13,'Innotech Serra Fasano','Aretusa',29,28]
 ];
 const NOI='Innotech Serra Fasano';
 const partite=[ // Serie A Silver maschile, girone B – calendario FIGH. Per il link al video della partita aggiungi tv:'https://www.youtube.com/watch?v=...'. Per un risultato scrivi ris:'28-25' (prima i gol di casa)
@@ -1061,9 +1067,9 @@ const giovanili={
   [3,'2026-12-13T11:00','Innotech Serra Fasano','Pallamano Conversano A',28,45],
   [3,'2026-12-13T16:30','Fidelis Andria','Pallamano Conversano Norba',39,20],
   [3,'2026-12-13T18:00','Pallamano Putignano','Handball New Team Fasano',56,13],
-  [4,'2026-12-20T12:00','Pallamano Altamura','Fidelis Andria',null,null],
-  [4,'2026-12-21T17:00','Pallamano Conversano A','Pallamano Noci',null,null],
-  [4,'2026-12-21T19:15','Handball New Team Fasano','Innotech Serra Fasano',null,null],
+  [4,'2026-12-20T12:00','Pallamano Altamura','Fidelis Andria',44,40],
+  [4,'2026-12-21T17:00','Pallamano Conversano A','Pallamano Noci',58,20],
+  [4,'2026-12-21T19:15','Handball New Team Fasano','Innotech Serra Fasano',18,38],
   [4,'2026-12-23T17:30','Pallamano Conversano Norba','Pallamano Putignano',null,null],
   [5,'2027-01-04T18:30','Pallamano Putignano','Pallamano Altamura',null,null],
   [5,'2027-01-10T11:00','Fidelis Andria','Pallamano Conversano A',null,null],
@@ -1175,6 +1181,15 @@ const giovanili={
 
 // RASSEGNA STAMPA – stagione 2026/27. Per aggiungere un articolo copia una riga e cambia data (anno-mese-giorno), testata, titolo e link.
 const articoli=[
+  {data:'2026-12-19',testata:'Osservatorio Fasano',titolo:'Innotech Serra Fasano–Aretusa, ultima sfida del 2026 per tornare al successo',link:'https://www.osservatoriooggi.it/sport/pallamano/innotech-serra-fasano-aretusa-ultima-sfida-del-2026-per-tornare-al-successo/'},
+  {data:'2026-12-17',testata:'Osservatorio Fasano',titolo:'Innotech Serra Fasano ko 32-24 sul campo della capolista Lions Teramo',link:'https://www.osservatoriooggi.it/sport/pallamano/innotech-serra-fasano-ko-32-24-sul-campo-della-capolista-lions-teramo/'},
+  {data:'2026-12-17',testata:'Antenna Sud',titolo:'Pallamano A/M Silver, Serra Fasano si arrende alla capolista Teramo',link:'https://www.antennasud.com/pallamano-a-m-silver-serra-fasano-si-arrende-alla-capolista-teramo/'},
+  {data:'2026-12-19',testata:'Antenna Sud',titolo:'Pallamano A/M Silver, Serra Fasano ospita l’Aretusa per tenersi fuori dai playout',link:'https://www.antennasud.com/pallamano-a-m-silver-serra-fasano-ospita-laretusa-per-tenersi-fuori-dai-playout/'},
+  {data:'2026-12-20',testata:'Go Fasano',titolo:'Serie A Silver, la Innotech Fasano chiude tra le mura amiche l’anno',link:'https://gofasano.com/secondarie/serie-a-silver-la-innotech-fasano-chiude-tra-le-mura-amiche-lanno/'},
+  {data:'2026-11-26',testata:'Go Fasano',titolo:'Serie A Silver, la Innotech Fasano stacca la zona play-out e sogna in grande',link:'https://gofasano.com/secondarie/serie-a-silver-la-innotech-fasano-stacca-la-zona-play-out-e-sogna-in-grande/'},
+  {data:'2026-12-16',testata:'HandballTime',titolo:'L’Innotech Serra Fasano non può nulla contro la capolista',link:'https://www.handballtime.it/innotech-serra-fasano-lions-teramo-32-24-serie-a-silver/'},
+  {data:'2026-12-21',testata:'Siracusa News',titolo:'Serie A Silver: Pallamano Aretusa sconfitta di misura a Fasano',link:'https://www.siracusanews.it/serie-a-silver-pallamano-aretusa-sconfitta-di-misura-a-fasano/'},
+  {data:'2026-12-21',testata:'WebMarte TV',titolo:'Siracusa | Serie A Silver, Pallamano Aretusa sconfitta dal Fasano',link:'https://www.webmarte.tv/siracusa-serie-a-silver-pallamano-aretusa-sconfitta-dal-fasano/'},
   {data:'2026-12-12',testata:'emmelle.it',titolo:'Pallamano, sabato a due facce: dominio Lions, stop per la Sirio Toyota',link:'https://www.emmelle.it/2026/12/12/pallamano-sabato-a-due-facce-dominio-lions-stop-per-la-sirio-toyota/'},
   {data:'2026-12-11',testata:'HandballTime',titolo:'Lions Teramo, Izzi guarda al girone di ritorno: «Sarà molto più complicato»',link:'https://www.handballtime.it/lions-teramo-izzi-guarda-al-girone-di-ritorno-sara-molto-piu-complicato/'},
   {data:'2026-12-10',testata:'Tuttosport24ore',titolo:'Lions Teramo, contro Serra Fasano comincia il ritorno: Izzi punta sui punti in casa',link:'https://www.tuttosport24ore.it/news/Lions-Teramo-contro-Serra-Fasano-comincia-il-ritorno-Izzi-punta-sui-punti-in-casa/216209.htm'},
